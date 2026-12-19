@@ -2,6 +2,12 @@
 title: "Adriel Barretto"
 ---
 
-This is a Quarto website.
+My name is Adriel Barretto, and I am currently a first year PhD student at the University of Michigan. My research area is at the intersection of:
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+- Hypergraphs
+- Latent Spaces
+- Anytime Valid Inference
+
+Before then, I completed my undergraduate in mathematics with distinction at the University of Virginia from 2021–2025 and my Master of Statistics at the University of Virginia.
+
+![](headshot.JPG){fig-alt="Photo of Adriel Barretto" width="300px"}

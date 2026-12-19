@@ -4,6 +4,48 @@
     "href": "index.html",
     "title": "Adriel Barretto",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "My name is Adriel Barretto, and I am currently a first year PhD student at the University of Michigan. My research area is at the intersection of:\n\nHypergraphs\nLatent Spaces\nAnytime Valid Inference\n\nBefore then, I completed my undergraduate in mathematics with distinction at the University of Virginia from 2021–2025 and my Master of Statistics at the University of Virginia."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Graduate Student Instructor, Introduction to Data Science — DATASCI 101 (August 2026 – December 2026)\nGraduate Student Instructor, Introduction to Statistics and Data Analysis — STATS 250 (January 2027 – May 2027)"
+  },
+  {
+    "objectID": "teaching.html#at-the-university-of-michigan",
+    "href": "teaching.html#at-the-university-of-michigan",
+    "title": "Teaching",
+    "section": "",
+    "text": "Graduate Student Instructor, Introduction to Data Science — DATASCI 101 (August 2026 – December 2026)\nGraduate Student Instructor, Introduction to Statistics and Data Analysis — STATS 250 (January 2027 – May 2027)"
+  },
+  {
+    "objectID": "teaching.html#at-the-university-of-virginia",
+    "href": "teaching.html#at-the-university-of-virginia",
+    "title": "Teaching",
+    "section": "At the University of Virginia",
+    "text": "At the University of Virginia\n\nTeaching Assistant, Ordinary Differential Equations — APMA 2130 (January 2025 – May 2025)\nHead Teaching Assistant, Exams, Computer Systems and Organization 1 — CS 2130 (August 2023 – December 2023)"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My Google Scholar page"
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\nAdriel Barretto, Zachary Lubberts. “Limiting distribution of ratios of Binomial random variables.” The Oculus, 80–91, April 2025."
+  },
+  {
+    "objectID": "research.html#research-experience",
+    "href": "research.html#research-experience",
+    "title": "Research",
+    "section": "Research Experience",
+    "text": "Research Experience\n\nResearch Assistant, UVA Department of Politics (April 2025 – April 2026)\nResearch Assistant, UVA Department of Economics (December 2023 – May 2025)\nUndergraduate Researcher, University of Virginia Department of Statistics (September 2023 – February 2025)"
   }
 ]

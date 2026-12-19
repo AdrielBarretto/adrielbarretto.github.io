@@ -1,0 +1,13 @@
+---
+title: "Teaching"
+---
+
+## At the University of Michigan
+
+- **Graduate Student Instructor**, Introduction to Data Science — DATASCI 101 (August 2026 – December 2026)
+- **Graduate Student Instructor**, Introduction to Statistics and Data Analysis — STATS 250 (January 2027 – May 2027)
+
+## At the University of Virginia
+
+- **Teaching Assistant**, Ordinary Differential Equations — APMA 2130 (January 2025 – May 2025)
+- **Head Teaching Assistant, Exams**, Computer Systems and Organization 1 — CS 2130 (August 2023 – December 2023)
