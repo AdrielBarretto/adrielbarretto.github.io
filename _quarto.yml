@@ -12,7 +12,15 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+    right:
+      - icon: github
+        href: https://github.com/adrielbarretto
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=YxujFLwAAAAJ&hl=en
 
 format:
   html:
@@ -20,4 +28,4 @@ format:
       - cosmo
       - brand
     css: styles.css
-    toc: true
+    toc: false
