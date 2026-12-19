@@ -1,8 +1,13 @@
 project:
   type: website
+  output-dir: docs
+  resources:
+    - .nojekyll
 
 website:
   title: "Adriel Barretto"
+  site-url: "https://adrielbarretto.github.io"
+  description: "Adriel Barretto — Ph.D. Student in Statistics at the University of Michigan."
   navbar:
     left:
       - href: index.qmd
@@ -16,6 +21,3 @@ format:
       - brand
     css: styles.css
     toc: true
-
-
-
