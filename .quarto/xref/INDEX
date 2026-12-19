@@ -4,5 +4,11 @@
   },
   "about.qmd": {
     "about.html": "05b4574c"
+  },
+  "reserach.qmd": {
+    "reserach.html": "461d71ef"
+  },
+  "teaching.qmd": {
+    "teaching.html": "9bf79cc5"
   }
 }
