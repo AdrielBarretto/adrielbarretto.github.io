@@ -1,0 +1,29 @@
+:root{--bg:#f8f9fb;--ink:#1b2133;--muted:#4a5468;--text:#333;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"EB Garamond",Georgia,serif;font-size:1.15rem;line-height:1.45}
+header{background:#fff;border:1px solid #e3e6ec;display:flex;justify-content:space-between;align-items:center;padding:.9rem 2.2rem;position:sticky;top:0;z-index:10}
+header .name{font-size:2.3rem;font-weight:700;color:var(--ink);text-decoration:none}
+nav a{font-size:1.6rem;color:var(--muted);text-decoration:none;margin-left:1.6rem}
+nav a:hover,nav a.active{color:var(--ink);text-decoration:underline}
+h2,h3{font-family:"Playfair Display",serif;font-weight:400;color:var(--muted)}
+h2{font-size:1.9rem;margin:1.2rem 0 .4rem}
+h3{font-size:1.5rem}
+.two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;padding:1rem 1.2rem}
+.two-col.flip{grid-template-columns:1fr 1.2fr}
+.two-col.personal{grid-template-columns:1fr 1fr}
+figure img{width:100%;display:block}
+figcaption{font-size:.95rem;color:var(--muted);margin-top:.4rem}
+.edu h3{font-style:italic;margin:.6rem 0 .5rem}
+.edu ul{list-style:none;text-align:center;margin-bottom:1.2rem}
+ul{margin-left:1.6rem}
+li{margin:.15rem 0}
+.banner{width:100%;height:290px;object-fit:cover;display:block}
+.teach{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:1.5rem 1.5rem}
+.teach h3{color:#111;font-size:1.4rem;margin-bottom:1rem}
+.teach ul ul{list-style:circle}
+.hobby h3{margin-top:.8rem}
+.hobby p{margin-left:1.5rem;font-size:1.05rem}
+.hobby h2.learn{text-decoration:underline;margin-top:1.2rem}
+.hobby .wl h3{margin-left:.8rem}
+@media(max-width:800px){.two-col,.two-col.flip,.two-col.personal,.teach{grid-template-columns:1fr}
+header{flex-direction:column;gap:.5rem}nav a{margin:0 .8rem}}
