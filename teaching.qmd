@@ -2,12 +2,24 @@
 title: "Teaching"
 ---
 
-## At the University of Michigan
+::: {.grid}
 
-- **Graduate Student Instructor**, Introduction to Data Science — DATASCI 101 (August 2026 – December 2026)
-- **Graduate Student Instructor**, Introduction to Statistics and Data Analysis — STATS 250 (January 2027 – May 2027)
+::: {.g-col-12 .g-col-md-7}
+## University of Michigan
+*Graduate Student Instructor*
 
-## At the University of Virginia
+- **Fall 2026:** DATASCI 101 — Introduction to Data Science
+- **Winter 2027:** STATS 250 — Introduction to Statistics and Data Analysis
 
-- **Teaching Assistant**, Ordinary Differential Equations — APMA 2130 (January 2025 – May 2025)
-- **Head Teaching Assistant, Exams**, Computer Systems and Organization 1 — CS 2130 (August 2023 – December 2023)
+## University of Virginia
+*Teaching Assistant*
+
+- **Spring 2025:** APMA 2130 — Ordinary Differential Equations
+- **Fall 2023:** CS 2130 — Computer Systems and Organization 1 *(Head Teaching Assistant, Exams)*
+:::
+
+::: {.g-col-12 .g-col-md-5}
+![*Niagara* — Frederic Edwin Church](niagara.jpg){fig-alt="Niagara by Frederic Edwin Church" width="100%"}
+:::
+
+:::

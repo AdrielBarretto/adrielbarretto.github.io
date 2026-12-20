@@ -1,13 +1,22 @@
 ---
-title: "Adriel Barretto"
+title: ""
 ---
 
-My name is Adriel Barretto, and I am currently a first year PhD student at the University of Michigan. My research area is at the intersection of:
+::: {.grid .align-items-center}
 
-- Hypergraphs
-- Latent Spaces
-- Anytime Valid Inference
+::: {.g-col-12 .g-col-md-5}
+![](headshot.JPG){fig-alt="Photo of Adriel Barretto" width="100%"}
+:::
 
-Before then, I completed my undergraduate in mathematics with distinction at the University of Virginia from 2021–2025 and my Master of Statistics at the University of Virginia.
+::: {.g-col-12 .g-col-md-7 .edu-block}
+# Adriel Barretto
 
-![](headshot.JPG){fig-alt="Photo of Adriel Barretto" width="300px"}
+### University of Michigan
+- PhD in Statistics
+
+### University of Virginia
+- MS in Statistics
+- BA in Mathematics
+:::
+
+:::

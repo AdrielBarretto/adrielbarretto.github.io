@@ -16,6 +16,8 @@ website:
         text: Research
       - href: teaching.qmd
         text: Teaching
+      - href: personal.qmd
+        text: Personal
     right:
       - icon: github
         href: https://github.com/adrielbarretto
