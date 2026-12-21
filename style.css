@@ -27,3 +27,85 @@ li{margin:.15rem 0}
 .hobby .wl h3{margin-left:.8rem}
 @media(max-width:800px){.two-col,.two-col.flip,.two-col.personal,.teach{grid-template-columns:1fr}
 header{flex-direction:column;gap:.5rem}nav a{margin:0 .8rem}}
+
+/* ---- Slide-matched proportions (desktop) ---- */
+:root{--hdr:14vh}
+@media(min-width:801px){
+ body{min-height:100vh;display:flex;flex-direction:column}
+ header{height:var(--hdr);min-height:70px;padding:0 2.2rem}
+ main{flex:1}
+ /* Home: photo 65% wide, fills height; text on right */
+ .home main{display:grid;grid-template-columns:65.5% 1fr;gap:0;padding:1vh 0 1vh 0;height:calc(100vh - var(--hdr))}
+ .home figure,.home figure img{height:100%}
+ .home figure img{object-fit:cover;object-position:center top}
+ .home .edu{padding:1rem 1.5rem;align-self:start}
+ /* Research: image ~45% wide, text ~52% */
+ .research main{display:grid;grid-template-columns:45% 1fr;gap:2rem;padding:2rem 1rem 1rem 1rem;align-items:start}
+ /* Teaching: banner ~52% of page height, text below */
+ .teaching .banner{height:calc(52vh);}
+ .teaching main{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:1.5rem 1.5rem;flex:1;align-items:start}
+ /* Personal: text left, tall image ~34% right */
+ .personal-page main{display:grid;grid-template-columns:1fr 34%;gap:2rem;padding:1rem 1.2rem;height:calc(100vh - var(--hdr))}
+ .personal-page figure{height:100%;display:flex;flex-direction:column}
+ .personal-page figure img{flex:1;min-height:0;object-fit:cover;width:100%}
+}
+
+/* ===== v3: header height matches 84px, classy home + personal pages ===== */
+:root{--hdr:84px;--gold:#9a7b4f;--hair:#ddd6c6;--navy:#1b2133}
+header{border-color:#e6e2d8}
+nav{display:flex;gap:0}
+nav a{margin-left:0;padding:0 1.6rem;letter-spacing:.03em}
+nav a:last-child{padding-right:0}
+
+/* HOME */
+.page-home .home-grid{display:grid;grid-template-columns:44% 1fr;gap:2.5rem;padding:1.5rem 2.2rem 1.5rem 2.2rem;height:calc(100vh - var(--hdr));min-height:640px}
+.page-home .home-left{display:flex;flex-direction:column;gap:1rem;min-height:0}
+.page-home .portrait{flex:1;min-height:0}
+.page-home .portrait img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
+.contact{border-top:1px solid var(--gold);padding-top:.8rem;display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1.5rem}
+.contact dt{font-family:"Playfair Display",serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.contact dd{font-size:1.1rem;color:var(--navy)}
+.contact a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--hair)}
+.contact a:hover{border-color:var(--gold)}
+.timeline-card{background:#fff;border:1px solid var(--hair);box-shadow:0 1px 0 #fff inset,0 14px 34px -22px rgba(27,33,51,.35);padding:2.2rem 2.8rem;display:flex;flex-direction:column;justify-content:space-between;min-height:0}
+.tl-title{font-family:"Playfair Display",serif;font-weight:400;font-size:2.1rem;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);text-align:center;margin:0;padding-bottom:1rem;border-bottom:1px solid var(--gold)}
+.tl-group h3{font-family:"Playfair Display",serif;font-weight:400;font-size:.95rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 1rem 0}
+.tl{list-style:none;margin:0;padding:0;position:relative;display:flex;flex-direction:column;gap:1.15rem}
+.tl::before{content:"";position:absolute;left:calc(9.5rem + 5px);top:.7rem;bottom:.7rem;width:1px;background:var(--hair)}
+.tl li{display:grid;grid-template-columns:9.5rem 1.7rem 1fr;align-items:baseline;margin:0}
+.tl li::before{content:"";grid-column:2;grid-row:1;width:11px;height:11px;border-radius:50%;box-sizing:border-box;position:relative;top:1px;justify-self:start;z-index:1}
+.tl .edu::before{background:var(--navy);border:2px solid var(--navy)}
+.tl .exp::before{background:#fff;border:2px solid var(--gold)}
+.tl .when{grid-column:1;grid-row:1;text-align:right;padding-right:.4rem;font-size:1rem;letter-spacing:.06em;color:var(--muted);font-variant-numeric:lining-nums}
+.tl li>div{grid-column:3;grid-row:1}
+.tl strong{display:block;font-family:"Playfair Display",serif;font-weight:500;font-size:1.28rem;color:var(--navy);line-height:1.25}
+.tl em{display:block;font-size:1.08rem;color:var(--muted);margin-top:.1rem}
+
+/* PERSONAL */
+.page-personal .hobbies{display:grid;grid-template-columns:repeat(4,1fr);gap:2.4rem;padding:2rem 3rem 2.5rem;align-items:start}
+.hcol figure{height:46vh;min-height:300px;overflow:hidden;margin:0}
+.hcol img{width:100%;height:100%;object-fit:cover;display:block}
+.hcol h2{font-family:"Playfair Display",serif;font-weight:400;font-size:1.05rem;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin:1.2rem 0 .9rem;padding-bottom:.7rem;border-bottom:1px solid var(--gold)}
+.hcol ul{list-style:none;margin:0;padding:0}
+.hcol li{font-size:1.3rem;color:var(--muted);padding:.22rem 0;margin:0}
+
+@media(max-width:1100px) and (min-width:801px){.page-personal .hobbies{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){
+ .page-home .home-grid{display:block;height:auto;padding:1rem}
+ .page-home .portrait{height:55vh}
+ .contact{grid-template-columns:1fr;margin-bottom:1.5rem}
+ .timeline-card{padding:1.4rem}
+ .tl::before{left:calc(5.6rem + 5px)}
+ .tl li{grid-template-columns:5.6rem 1.7rem 1fr}
+ .tl .when{font-size:.85rem}
+ .page-personal .hobbies{grid-template-columns:1fr 1fr;gap:1.4rem;padding:1rem}
+ .hcol figure{height:30vh}
+}
+
+/* ===== v3 refinements ===== */
+.page-home .timeline-card{justify-content:flex-start}
+.page-home .tl-group{flex:1;display:flex;flex-direction:column;justify-content:center}
+.hcol figure{height:min(54vh,640px)}
+.hcol:nth-child(1) img{object-position:center 0%}
+.hcol:nth-child(3) img{object-position:center 6%}
+.hcol:nth-child(4) img{object-position:center 60%}
