@@ -27,3 +27,180 @@ li{margin:.15rem 0}
 .hobby .wl h3{margin-left:.8rem}
 @media(max-width:800px){.two-col,.two-col.flip,.two-col.personal,.teach{grid-template-columns:1fr}
 header{flex-direction:column;gap:.5rem}nav a{margin:0 .8rem}}
+
+/* ---- Slide-matched proportions (desktop) ---- */
+:root{--hdr:14vh}
+@media(min-width:801px){
+ body{min-height:100vh;display:flex;flex-direction:column}
+ header{height:var(--hdr);min-height:70px;padding:0 2.2rem}
+ main{flex:1}
+ /* Home: photo 65% wide, fills height; text on right */
+ .home main{display:grid;grid-template-columns:65.5% 1fr;gap:0;padding:1vh 0 1vh 0;height:calc(100vh - var(--hdr))}
+ .home figure,.home figure img{height:100%}
+ .home figure img{object-fit:cover;object-position:center top}
+ .home .edu{padding:1rem 1.5rem;align-self:start}
+ /* Research: image ~45% wide, text ~52% */
+ .research main{display:grid;grid-template-columns:45% 1fr;gap:2rem;padding:2rem 1rem 1rem 1rem;align-items:start}
+ /* Teaching: banner ~52% of page height, text below */
+ .teaching .banner{height:calc(52vh);}
+ .teaching main{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:1.5rem 1.5rem;flex:1;align-items:start}
+ /* Personal: text left, tall image ~34% right */
+ .personal-page main{display:grid;grid-template-columns:1fr 34%;gap:2rem;padding:1rem 1.2rem;height:calc(100vh - var(--hdr))}
+ .personal-page figure{height:100%;display:flex;flex-direction:column}
+ .personal-page figure img{flex:1;min-height:0;object-fit:cover;width:100%}
+}
+
+/* ===== v3: header height matches 84px, classy home + personal pages ===== */
+:root{--hdr:84px;--gold:#9a7b4f;--hair:#ddd6c6;--navy:#1b2133}
+header{border-color:#e6e2d8}
+nav{display:flex;gap:0}
+nav a{margin-left:0;padding:0 1.6rem;letter-spacing:.03em}
+nav a:last-child{padding-right:0}
+
+/* HOME */
+.page-home .home-grid{display:grid;grid-template-columns:44% 1fr;gap:2.5rem;padding:1.5rem 2.2rem 1.5rem 2.2rem;height:calc(100vh - var(--hdr));min-height:640px}
+.page-home .home-left{display:flex;flex-direction:column;gap:1rem;min-height:0}
+.page-home .portrait{flex:1;min-height:0}
+
+.contact{border-top:1px solid var(--gold);padding-top:.8rem;display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1.5rem}
+.contact dt{font-family:"Playfair Display",serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.contact dd{font-size:1.1rem;color:var(--navy)}
+.contact a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--hair)}
+.contact a:hover{border-color:var(--gold)}
+.timeline-card{background:#fff;border:1px solid var(--hair);box-shadow:0 1px 0 #fff inset,0 14px 34px -22px rgba(27,33,51,.35);padding:2.2rem 2.8rem;display:flex;flex-direction:column;justify-content:space-between;min-height:0}
+.tl-title{font-family:"Playfair Display",serif;font-weight:400;font-size:2.1rem;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);text-align:center;margin:0;padding-bottom:1rem;border-bottom:1px solid var(--gold)}
+.tl-group h3{font-family:"Playfair Display",serif;font-weight:400;font-size:.95rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 1rem 0}
+.tl{list-style:none;margin:0;padding:0;position:relative;display:flex;flex-direction:column;gap:1.15rem}
+.tl::before{content:"";position:absolute;left:calc(var(--w) + 5px);top:.7rem;bottom:.7rem;width:1px;background:var(--hair)}
+.tl li{display:grid;grid-template-columns:var(--w) 1.7rem 1fr;align-items:baseline;margin:0}
+.tl li::before{content:"";grid-column:2;grid-row:1;width:11px;height:11px;border-radius:50%;box-sizing:border-box;position:relative;top:1px;justify-self:start;z-index:1}
+.tl .edu::before{background:var(--navy);border:2px solid var(--navy)}
+.tl .exp::before{background:#fff;border:2px solid var(--gold)}
+.tl .when{grid-column:1;grid-row:1;text-align:right;padding-right:.4rem;font-size:1rem;letter-spacing:.06em;color:var(--muted);font-variant-numeric:lining-nums}
+.tl li>div{grid-column:3;grid-row:1}
+.tl strong{display:block;font-family:"Playfair Display",serif;font-weight:500;font-size:1.28rem;color:var(--navy);line-height:1.25}
+.tl em{display:block;font-size:1.08rem;color:var(--muted);margin-top:.1rem}
+
+/* PERSONAL */
+.page-personal .hobbies{display:grid;grid-template-columns:repeat(4,1fr);gap:2.4rem;padding:2rem 3rem 2.5rem;align-items:start}
+.hcol figure{height:46vh;min-height:300px;overflow:hidden;margin:0}
+.hcol img{width:100%;height:100%;object-fit:cover;display:block}
+.hcol h2{font-family:"Playfair Display",serif;font-weight:400;font-size:1.05rem;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin:1.2rem 0 .9rem;padding-bottom:.7rem;border-bottom:1px solid var(--gold)}
+.hcol ul{list-style:none;margin:0;padding:0}
+.hcol li{font-size:1.3rem;color:var(--muted);padding:.22rem 0;margin:0}
+
+@media(max-width:1100px) and (min-width:801px){.page-personal .hobbies{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){
+ .page-home .home-grid{display:block;height:auto;padding:1rem}
+ .page-home .portrait{height:55vh}
+ .contact{grid-template-columns:1fr;margin-bottom:1.5rem}
+ .timeline-card{padding:1.4rem}
+ .tl::before{left:calc(5.6rem + 5px)}
+ .tl li{grid-template-columns:5.6rem 1.7rem 1fr}
+ .tl .when{font-size:.85rem}
+ .page-personal .hobbies{grid-template-columns:1fr 1fr;gap:1.4rem;padding:1rem}
+ .hcol figure{height:30vh}
+}
+
+/* ===== v3 refinements ===== */
+.page-home .timeline-card{justify-content:flex-start}
+.page-home .tl-group{flex:1;display:flex;flex-direction:column;justify-content:center}
+.hcol figure{height:min(54vh,640px)}
+.hcol:nth-child(1) img{object-position:center 0%}
+.hcol:nth-child(3) img{object-position:center 6%}
+.hcol:nth-child(4) img{object-position:center 60%}
+
+/* ===== v4: research + teaching share the home/personal system ===== */
+.tl{--w:9.5rem}
+.tl.wide{--w:11.6rem}
+.tl .when{white-space:nowrap}
+.sec{font-family:"Playfair Display",serif;font-weight:400;font-size:.95rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 1.1rem;padding-bottom:.7rem;border-bottom:1px solid var(--gold)}
+
+/* RESEARCH */
+.page-research .research-grid{display:grid;grid-template-columns:44% 1fr;gap:2.5rem;padding:1.5rem 2.2rem;min-height:calc(100vh - var(--hdr))}
+.research-left{display:flex;flex-direction:column;gap:1.6rem;min-width:0}
+.art{margin:0}
+.art img{width:100%;display:block}
+.art figcaption,.hero figcaption{font-style:italic;font-size:1rem;color:var(--muted);margin-top:.5rem;letter-spacing:.02em}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.7rem}
+.chips li{margin:0;font-size:1.2rem;color:var(--navy);border:1px solid var(--hair);background:#fff;padding:.35rem 1.1rem}
+.page-research .timeline-card{justify-content:flex-start;gap:2rem;padding:2.4rem 2.8rem}
+.page-research .tl-group h3{padding-bottom:.7rem;border-bottom:1px solid var(--gold);margin-bottom:1.3rem}
+.pub{border-left:2px solid var(--gold);padding:.1rem 0 .1rem 1.2rem}
+.pub p{font-size:1.28rem;line-height:1.5;color:var(--navy);margin:0}
+
+/* TEACHING */
+.hero{margin:0;position:relative}
+.hero img{width:100%;height:min(48vh,520px);object-fit:cover;object-position:center 58%;display:block}
+.hero figcaption{padding:0 3rem}
+.page-teaching .teach-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:1.6rem 3rem 2.5rem;align-items:start}
+.teach-grid .sec{color:var(--navy);font-size:1rem}
+
+@media(max-width:800px){
+ .page-research .research-grid{display:block;padding:1rem}
+ .research-left{margin-bottom:1.5rem}
+ .tl.wide{--w:6.6rem}
+ .tl .when{white-space:normal}
+ .page-teaching .teach-grid{grid-template-columns:1fr;gap:2rem;padding:1rem}
+ .hero img{height:30vh}
+ .hero figcaption{padding:0 1rem}
+}
+
+/* ===== v4 refinements ===== */
+.page-research .research-grid{height:calc(100vh - var(--hdr));min-height:640px}
+.page-research .art{display:flex;flex-direction:column;min-height:0}
+.page-research .art img{flex:1;min-height:0;height:100%;object-fit:cover;object-position:42% center}
+.page-research .tl-group{flex:1;display:flex;flex-direction:column;justify-content:center}
+.page-research .tl-group h3{margin-bottom:1.3rem}
+.hero img{height:min(56vh,620px)}
+.page-teaching .tl{--w:8rem;gap:1.4rem}
+.page-teaching .teach-grid{padding-top:1.8rem}
+@media(max-width:800px){.page-research .research-grid{height:auto}.page-research .art img{height:34vh;flex:none}}
+
+/* ===== v5: research interests as a list, content anchored to the top ===== */
+.page-research .timeline-card{justify-content:space-between;gap:0}
+.page-research .tl-group{flex:none;display:block}
+.interest-list{list-style:none;margin:0;padding:0}
+.interest-list li{position:relative;margin:0;padding:.28rem 0 .28rem 1.5rem;font-size:1.3rem;color:var(--navy)}
+.interest-list li::before{content:"";position:absolute;left:.15rem;top:50%;width:6px;height:6px;margin-top:-3px;background:var(--gold);transform:rotate(45deg)}
+
+/* ===== v5b: tighter Research card ===== */
+.page-research .timeline-card{justify-content:flex-start;gap:2.2rem;align-self:start;padding:2.2rem 2.8rem 2.4rem}
+.page-research .timeline-card{gap:2.8rem;padding:2.6rem 2.8rem 2.8rem}
+.page-research .interest-list li{font-size:1.4rem;padding:.34rem 0 .34rem 1.5rem}
+.page-research .pub p{font-size:1.38rem}
+.page-research .tl strong{font-size:1.4rem}
+.page-research .tl em{font-size:1.18rem}
+.page-research .tl.wide{gap:1.5rem}
+
+/* ===== v6: Safari-safe image frames + smaller teaching banner ===== */
+.frame{position:relative;flex:1 1 auto;min-height:0;overflow:hidden}
+.frame img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block}
+.page-home .portrait{display:flex;flex-direction:column;margin:0;flex:1 1 auto;min-height:0}
+.page-home .portrait img{object-position:center 22%}
+.page-research .art{display:flex;flex-direction:column;min-height:0;margin:0}
+.page-research .art .frame img{object-position:42% center}
+.page-research .research-left,.page-research .research-grid>*{min-width:0}
+.hero img{height:min(36vh,380px);object-position:center 60%}
+.page-teaching .teach-grid{padding-top:1.4rem}
+.hero img{height:min(40vh,420px)}
+.page-teaching .teach-grid{gap:4rem;padding:2rem 3rem}
+.page-teaching .sec{font-size:1.1rem;margin-bottom:1.6rem}
+.page-teaching .tl{--w:9rem;gap:2.2rem}
+.page-teaching .tl strong{font-size:1.65rem}
+.page-teaching .tl em{font-size:1.3rem}
+.page-teaching .tl .when{font-size:1.15rem}
+@media(max-width:800px){.hero img{height:26vh}.page-teaching .tl{--w:5.6rem}.page-teaching .tl strong{font-size:1.3rem}}
+
+/* ===== v7: image heights that don't depend on wrapper markup (works in Safari) ===== */
+@media(min-width:801px){
+ .frame{position:static;flex:none;overflow:visible;min-height:0}
+ .frame img{position:static}
+ .page-home .home-left{gap:.35rem}
+ .page-home .portrait{flex:none;margin:0}
+ .page-home .portrait img{display:block;position:static;width:100%;height:calc(100vh - var(--hdr) - 10.4rem);min-height:320px;object-fit:cover;object-position:center 22%}
+ .page-home .contact{padding-top:.55rem;gap:.55rem 1.5rem}
+ .page-research .art{flex:none;margin:0}
+ .page-research .art img{display:block;position:static;width:100%;height:calc(100vh - var(--hdr) - 5.2rem);min-height:360px;object-fit:cover;object-position:42% center}
+}
+@media(max-width:800px){.page-home .portrait img{width:100%;height:55vh;object-fit:cover;display:block;position:static}.page-research .art img{width:100%;height:34vh;object-fit:cover;display:block;position:static}}
